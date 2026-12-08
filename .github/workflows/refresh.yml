@@ -1,0 +1,54 @@
+name: nightly profile refresh
+
+# Redraws every card from public GitHub data and commits assets/, README.md and scripts/state.json when
+# anything changed. No secret is needed: the built-in GITHUB_TOKEN only lifts the API rate limit.
+on:
+  schedule:
+    - cron: "23 18 * * *"   # 00:23 in Dhaka, off the top of the hour (GitHub delays busy-time runs)
+  workflow_dispatch:         # run it by hand from the Actions tab
+  push:
+    paths:
+      - "scripts/**"
+      - "profile.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+      - run: pip install -r scripts/requirements.txt
+      # build.py exits non-zero when a source has failed for more than 3 days (the cards are then drawn from
+      # the saved copy). The commit still runs; the last step turns the run red so GitHub emails you.
+      - id: build
+        run: python scripts/build.py
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit the refreshed cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets README.md scripts/state.json
+          if git diff --cached --quiet; then
+            echo "nothing changed"
+          else
+            git commit -m "chore: nightly profile refresh"
+            git push
+          fi
+      - name: Fail the run when the build failed
+        if: steps.build.outcome == 'failure'
+        run: |
+          echo "build.py failed: see the build step's log"
+          exit 1

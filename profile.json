@@ -1,0 +1,128 @@
+{
+  "_about": "Every hand-kept fact on the profile. Edit text here, then run: python scripts/build.py. Numbers that change by themselves (contributions, streaks, repos, stars, followers) are fetched from GitHub every night and never typed here. Sources: the resume (Dec 2026), al-shahriar.netlify.app and the old README.",
+
+  "user": "brainshahriar",
+  "_accounts": "Every account whose public contributions, repos and stars are added together on the GitHub board. Keep only the first one to show this account alone.",
+  "accounts": ["brainshahriar", "shahriarbjit"],
+  "since_year": 2021,
+
+  "name": "Shahriar",
+  "full_name": "Al Shahriar Mehedi",
+  "monogram": "S",
+  "role": "senior software engineer",
+  "location": "Dhaka, Bangladesh",
+  "terminal_title": "shahriar@dhaka: ~",
+  "career_start": "2021-08-01",
+  "tagline": "Senior full-stack engineer building APIs, search and AI features for clients in Europe and Japan.",
+  "tags": [["Backend & APIs", "blue"], ["AI integration", "violet"], ["Elasticsearch", "amber"], ["React · Next.js", "rose"]],
+  "sticker": {"label": "portfolio", "url": "https://al-shahriar.netlify.app/"},
+
+  "links": [
+    {"id": "site", "label": "Portfolio", "handle": "", "url": "https://al-shahriar.netlify.app/", "fill": "card", "icon": "globe"},
+    {"id": "linkedin", "label": "LinkedIn", "handle": "sh4hriar", "url": "https://linkedin.com/in/sh4hriar/", "fill": "blue", "icon": null},
+    {"id": "medium", "label": "Medium", "handle": "@shahriarmehedi94", "url": "https://medium.com/@shahriarmehedi94", "fill": "green", "icon": null},
+    {"id": "email", "label": "Email", "handle": "", "url": "mailto:shahriarmehedi94@gmail.com", "fill": "rose", "icon": "mail"}
+  ],
+
+  "whoami": "{years}+ years building scalable web apps, APIs and AI features for clients in Europe and Japan.",
+  "experience": [
+    ["2022–now ", "Senior Software Engineer, BJIT"],
+    ["2021–22  ", "Software Engineer, Global Skills Development Agency"]
+  ],
+  "highlights": [
+    "First prize, BJIT Programming Contest",
+    "500+ problems solved on Codeforces, LeetCode and HackerRank",
+    "B.Sc. CSE, East West University · Scrum certified (2023)"
+  ],
+
+  "projects": [
+    {
+      "id": "ecommerce",
+      "name": "eCommerce Platform",
+      "icon": "cart",
+      "line": "Live store for a Japanese client: 100+ REST endpoints, 40K+ transactions a day.",
+      "status": "in production",
+      "live": true,
+      "chips": [["Symfony", "blue"], ["Node.js", "green"], ["Elasticsearch", "amber"]],
+      "fact": "search over 2M products · multi-currency",
+      "tint": "amber",
+      "url": "https://al-shahriar.netlify.app/projects"
+    },
+    {
+      "id": "assistant",
+      "name": "AI Assistant",
+      "icon": "spark",
+      "line": "Notes, expenses and a chat that answers questions from your own data.",
+      "status": "live",
+      "live": true,
+      "chips": [["React", "blue"], ["Laravel", "rose"], ["GPT-4o-mini", "violet"]],
+      "fact": "TypeScript · OpenRouter · personal project",
+      "tint": "violet",
+      "url": "https://my-assistant-1.netlify.app/"
+    },
+    {
+      "id": "lms",
+      "name": "Learning Platform",
+      "icon": "play",
+      "line": "A Laravel LMS with Vimeo and YouTube streaming, serving 200+ students.",
+      "status": "shipped 2021",
+      "live": false,
+      "chips": [["Laravel", "rose"], ["Vimeo", "teal"], ["YouTube", "amber"]],
+      "fact": "Global Skills Development Agency",
+      "tint": "teal",
+      "url": "https://globalskills.com.bd/"
+    },
+    {
+      "id": "portfolio",
+      "name": "Portfolio",
+      "icon": "window",
+      "line": "My site: projects, articles and a dark and light theme.",
+      "status": "live",
+      "live": true,
+      "chips": [["Next.js", "violet"], ["Tailwind", "teal"], ["TypeScript", "blue"]],
+      "fact": "al-shahriar.netlify.app",
+      "tint": "green",
+      "url": "https://al-shahriar.netlify.app/"
+    }
+  ],
+  "projects_note": "Most of my client work is under NDA. <a href=\"https://al-shahriar.netlify.app/contact\">Ask me</a> for a walkthrough · more on <a href=\"https://al-shahriar.netlify.app/projects\">al-shahriar.netlify.app</a>",
+
+  "stack": [
+    ["Languages", "blue", ["PHP", "JavaScript", "TypeScript", "Python", "C++"]],
+    ["Backend", "rose", ["Laravel", "Symfony", "Node.js", "Express", "NestJS", "Django", "CodeIgniter"]],
+    ["Frontend", "violet", ["React", "Next.js", "Vue", "Tailwind"]],
+    ["AI", "amber", ["OpenAI API", "LangChain", "RAG", "Embeddings", "Chroma", "Prompt engineering"]],
+    ["Data", "green", ["MySQL", "PostgreSQL", "MongoDB", "Redis", "Elasticsearch"]],
+    ["APIs", "teal", ["REST", "GraphQL", "WebSockets"]],
+    ["Cloud", "blue", ["AWS", "Docker", "Nginx", "CI/CD"]],
+    ["Testing", "green", ["PHPUnit", "Jest", "React Testing Library"]],
+    ["Workflow", "violet", ["Git", "Gerrit", "Jira", "Redmine", "Scrum"]]
+  ],
+
+  "articles": [
+    {
+      "id": "chatify",
+      "title": "Building a Real-Time Chat App with Laravel, React and Chatify",
+      "site": "LinkedIn",
+      "date": "2025-07-16",
+      "tint": "blue",
+      "url": "https://www.linkedin.com/pulse/building-real-time-chat-app-laravel-react-chatify-al-shahriar-mehedi-u2gyf/"
+    },
+    {
+      "id": "tokens",
+      "title": "Access Token, Refresh Token, Session, Cookie & Local Storage, Explained",
+      "site": "Medium",
+      "date": "2025-05-25",
+      "tint": "green",
+      "url": "https://medium.com/@shahriarmehedi94/access-token-refresh-token-session-cookie-local-storage-explained-with-examples-b5dee807c615"
+    },
+    {
+      "id": "redux",
+      "title": "Mastering React Redux Toolkit: Simpler State Management",
+      "site": "LinkedIn",
+      "date": "2025-05-04",
+      "tint": "violet",
+      "url": "https://www.linkedin.com/pulse/mastering-react-redux-toolkit-comprehensive-guide-al-shahriar-mehedi-ovmec/"
+    }
+  ]
+}
