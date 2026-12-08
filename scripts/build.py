@@ -37,7 +37,7 @@ def make_assets(data, P):
             out[f"badge-{l['id']}-{t}.svg"] = cards.badge(t, l)
         out[f"whoami-{t}.svg"] = cards.whoami(t, P, today)
         out[f"whoami-phone-{t}.svg"] = cards.whoami(t, P, today, phone=True)
-        for key, title, chip, fill in (("built", "What I've built", f"{len(P['projects'])} projects", "amber"),
+        for key, title, chip, fill in (("built", "What I've built", None, "amber"),
                                        ("stack", "Tech stack", "what I work with", "violet"),
                                        ("writing", "Writing", "articles on LinkedIn and Medium", "green")):
             out[f"label-{key}-{t}.svg"] = cards.label(t, title, chip, fill)
