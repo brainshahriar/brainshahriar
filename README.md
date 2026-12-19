@@ -24,7 +24,7 @@
 
 <picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/stack-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/stack-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack. Languages: PHP, JavaScript, TypeScript, Python, C++. Backend: Laravel, Symfony, Node.js, Express, NestJS, Django, CodeIgniter. Frontend: React, Next.js, Vue, Tailwind. AI: OpenAI API, LangChain, RAG, Embeddings, Chroma, Prompt engineering. Data: MySQL, PostgreSQL, MongoDB, Redis, Elasticsearch. APIs: REST, GraphQL, WebSockets. Cloud: AWS, Docker, Nginx, CI/CD. Testing: PHPUnit, Jest, React Testing Library. Workflow: Git, Gerrit, Jira, Redmine, Scrum."></picture>
 
-<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/github-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/github-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="On GitHub (accounts @brainshahriar + @shahriarbjit together): 100 contributions in the last year, 0 days no streak right now, 115 days longest streak, Sep 2021, 1,261 contributions since 2021, 128 public repos, 13 stars earned, 22 followers."></picture>
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/github-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/github-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="On GitHub (accounts @brainshahriar + @shahriarbjit together): 100 contributions in the last year, 0 days no streak right now, 115 days longest streak, Sep 2021, 1,263 contributions since 2021, 128 public repos, 13 stars earned, 22 followers."></picture>
 
 <picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-12m-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-12m-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-12m-dark.svg"><img src="assets/graph-12m-light.svg" width="100%" alt="100 contributions in the last 12 months"></picture>
 
@@ -34,9 +34,9 @@
 
 </details>
 
-<details><summary>2025: 13 contributions</summary>
+<details><summary>2025: 15 contributions</summary>
 
-<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2025-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2025-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2025-dark.svg"><img src="assets/graph-2025-light.svg" width="100%" alt="13 contributions in 2025"></picture>
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2025-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2025-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2025-dark.svg"><img src="assets/graph-2025-light.svg" width="100%" alt="15 contributions in 2025"></picture>
 
 </details>
 
